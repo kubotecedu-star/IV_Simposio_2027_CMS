@@ -1,16 +1,14 @@
 # Decap CMS + Decap Turbo
-# Completa site_id después de registrar este repositorio en https://turbo.decapcms.org/
 backend:
   name: turbo-github
-  repo: kubotecedu-star/IV_Simposio_2027_GitHub_Pages_publico
+  repo: kubotecedu-star/IV_Simposio_2027_CMS
   branch: main
-  site_id: REEMPLAZAR_CON_SITE_ID_DE_DECAP_TURBO
+  turbo_site_id: 7191c811-5cf9-4f0b-ad77-ef75301923dd
 
 media_folder: "assets/uploads"
 public_folder: "/assets/uploads"
 
 locale: "es"
-
 # Colecciones iniciales para el contenido estructurado.
 # No publicar cambios de estas colecciones hasta conectar los datos con las plantillas públicas.
 collections:
