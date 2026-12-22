@@ -1,0 +1,50 @@
+{
+  "titulo": "Ejes temáticos",
+  "ejes": [
+    {
+      "titulo": "Ontología, filosofía de la mente e inteligencia artificial",
+      "descripcion": "Naturaleza de la inteligencia artificial, conciencia, intencionalidad, agencia, cognición y relaciones entre inteligencia humana y artificial."
+    },
+    {
+      "titulo": "Epistemología e inteligencia artificial",
+      "descripcion": "Producción y justificación del conocimiento, agencia epistémica, confianza, autoridad epistémica, desinformación y pensamiento crítico."
+    },
+    {
+      "titulo": "Ética de la inteligencia artificial",
+      "descripcion": "Responsabilidad moral, autonomía, dignidad humana, transparencia, privacidad, sesgos algorítmicos y principios éticos para el desarrollo y uso de la inteligencia artificial."
+    },
+    {
+      "titulo": "Antropología filosófica, técnica y condición humana",
+      "descripcion": "Antropotecnia, transhumanismo, posthumanismo, mejoramiento humano y transformaciones de la condición humana mediadas por la tecnología."
+    },
+    {
+      "titulo": "Filosofía de la información e inteligencia artificial",
+      "descripcion": "Naturaleza de la información, realidad digital, entornos informacionales y relaciones entre información, conocimiento y tecnología."
+    },
+    {
+      "titulo": "Inteligencia artificial, ética ambiental y sostenibilidad",
+      "descripcion": "Impacto ambiental de los sistemas tecnológicos, consumo energético, sostenibilidad, justicia ambiental y aplicaciones de la inteligencia artificial frente a los desafíos ecológicos."
+    },
+    {
+      "titulo": "Inteligencia artificial, educación y formación humana",
+      "descripcion": "Transformaciones de los procesos de enseñanza y aprendizaje, integridad académica, autonomía intelectual, formación docente y desafíos pedagógicos."
+    },
+    {
+      "titulo": "Filosofía social y política de la inteligencia artificial",
+      "descripcion": "Democracia, relaciones de poder, vigilancia, desigualdad, justicia social, gobernanza tecnológica y transformaciones del trabajo."
+    },
+    {
+      "titulo": "Bioética, filosofía de la medicina e inteligencia artificial",
+      "descripcion": "Decisiones clínicas, responsabilidad profesional, autonomía del paciente, diagnóstico asistido por inteligencia artificial y dilemas bioéticos asociados a las tecnologías sanitarias."
+    },
+    {
+      "titulo": "Filosofía de la ciencia, metodología e inteligencia artificial",
+      "descripcion": "Transformaciones de la práctica científica, descubrimiento científico automatizado, explicación, modelización, validación de resultados y límites de la inteligencia artificial en la investigación científica."
+    },
+    {
+      "titulo": "Cosmotécnica, diversidad tecnológica e inteligencia artificial",
+      "descripcion": "Pluralismo tecnológico, tecnodiversidad, cosmovisiones y concepciones de la técnica, relaciones entre tecnología, cultura y naturaleza, perspectivas no occidentales sobre la inteligencia artificial y alternativas a la universalización de los modelos tecnológicos dominantes."
+    }
+  ],
+  "contenido_completo": "### Ejes temáticos propuestos\n\nExplora los ejes temáticos del simposio. Haz clic en cada recuadro para consultar su descripción.\n\n### Ontología, filosofía de la mente e inteligencia artificial\n\n### Epistemología e inteligencia artificial\n\n### Ética de la inteligencia artificial\n\n### Antropología filosófica, técnica y condición humana\n\n### Filosofía de la información e inteligencia artificial\n\n### Inteligencia artificial, ética ambiental y sostenibilidad\n\n### Inteligencia artificial, educación y formación humana\n\n### Filosofía social y política de la inteligencia artificial\n\n### Bioética, filosofía de la medicina e inteligencia artificial\n\n### Filosofía de la ciencia, metodología e inteligencia artificial\n\n### Cosmotécnica, diversidad tecnológica e inteligencia artificial\n\n### Nombre del eje temático\n\nDescripción del eje temático.\n"
+}
