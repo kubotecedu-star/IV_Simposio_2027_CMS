@@ -22,7 +22,7 @@
   fetch(url, {cache:'no-store'}).then(r => { if (!r.ok) throw new Error('No se pudo leer el contenido'); return r.json(); }).then(data => {
     const target = document.querySelector('[data-cms-content]');
     if (!target || !data.contenido_completo) return;
-    target.innerHTML = markdown(data.contenido_completo);
+    target.innerHTML = data.contenido_completo;
     target.dataset.cmsLoaded = 'true';
     target.classList.add('cms-rendered-content');
     if (Array.isArray(data.ejes) && data.ejes.length) {

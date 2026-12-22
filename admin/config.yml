@@ -21,6 +21,7 @@ collections:
     - label: Texto de presentación
       name: presentacion
       widget: text
+      required: false
     - label: Imagen principal
       name: imagen
       widget: image
@@ -28,11 +29,13 @@ collections:
     - label: Fecha del evento
       name: fecha
       widget: string
-    - label: Contenido actual completo de la página
+    - label: EDITOR HTML · Código completo de esta sección
       name: contenido_completo
-      widget: markdown
+      widget: code
       required: false
-      hint: Texto extraído de la página pública actual. Puedes revisarlo y editarlo desde aquí.
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
   - name: conmemoracion
     label: 02 · Conmemoración
     file: content/02-conmemoracion.json
@@ -44,6 +47,7 @@ collections:
     - label: Contenido
       name: contenido
       widget: markdown
+      required: false
     - label: Imágenes
       name: imagenes
       widget: list
@@ -52,11 +56,13 @@ collections:
         name: imagen
         widget: image
       required: false
-    - label: Contenido actual completo de la página
+    - label: EDITOR HTML · Código completo de esta sección
       name: contenido_completo
-      widget: markdown
+      widget: code
       required: false
-      hint: Texto extraído de la página pública actual. Puedes revisarlo y editarlo desde aquí.
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
   - name: simposio
     label: 03 · El Simposio
     file: content/03-el-simposio.json
@@ -68,6 +74,7 @@ collections:
     - label: Descripción
       name: descripcion
       widget: markdown
+      required: false
     - label: Datos destacados
       name: datos
       widget: list
@@ -79,11 +86,13 @@ collections:
         name: valor
         widget: string
       required: false
-    - label: Contenido actual completo de la página
+    - label: EDITOR HTML · Código completo de esta sección
       name: contenido_completo
-      widget: markdown
+      widget: code
       required: false
-      hint: Texto extraído de la página pública actual. Puedes revisarlo y editarlo desde aquí.
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
   - name: ejes
     label: 04 · Ejes temáticos
     file: content/04-ejes-tematicos.json
@@ -102,11 +111,14 @@ collections:
       - label: Descripción
         name: descripcion
         widget: text
-    - label: Contenido actual completo de la página
+        required: false
+    - label: EDITOR HTML · Código completo de esta sección
       name: contenido_completo
-      widget: markdown
+      widget: code
       required: false
-      hint: Texto extraído de la página pública actual. Puedes revisarlo y editarlo desde aquí.
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
   - name: programacion
     label: 05 · Programación
     file: content/05-programacion.json
@@ -135,11 +147,13 @@ collections:
         name: descripcion
         widget: text
         required: false
-    - label: Contenido actual completo de la página
+    - label: EDITOR HTML · Código completo de esta sección
       name: contenido_completo
-      widget: markdown
+      widget: code
       required: false
-      hint: Texto extraído de la página pública actual. Puedes revisarlo y editarlo desde aquí.
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
   - name: convocatoria
     label: 06 · Convocatoria
     file: content/06-convocatoria.json
@@ -151,6 +165,7 @@ collections:
     - label: Texto
       name: texto
       widget: markdown
+      required: false
     - label: Enlace de envío
       name: enlace
       widget: string
@@ -166,11 +181,13 @@ collections:
         name: archivo
         widget: file
       required: false
-    - label: Contenido actual completo de la página
+    - label: EDITOR HTML · Código completo de esta sección
       name: contenido_completo
-      widget: markdown
+      widget: code
       required: false
-      hint: Texto extraído de la página pública actual. Puedes revisarlo y editarlo desde aquí.
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
   - name: inscripcion
     label: 07 · Inscripción
     file: content/07-inscripcion.json
@@ -194,11 +211,13 @@ collections:
         name: categoria
         widget: string
       required: false
-    - label: Contenido actual completo de la página
+    - label: EDITOR HTML · Código completo de esta sección
       name: contenido_completo
-      widget: markdown
+      widget: code
       required: false
-      hint: Texto extraído de la página pública actual. Puedes revisarlo y editarlo desde aquí.
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
   - name: cronograma
     label: 08 · Cronograma
     file: content/08-cronograma.json
@@ -214,11 +233,13 @@ collections:
       - label: Detalle del hito
         name: detalle
         widget: text
-    - label: Contenido actual completo de la página
+    - label: EDITOR HTML · Código completo de esta sección
       name: contenido_completo
-      widget: markdown
+      widget: code
       required: false
-      hint: Texto extraído de la página pública actual. Puedes revisarlo y editarlo desde aquí.
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
   - name: organizacion
     label: 09 · Organización
     file: content/09-organizacion.json
@@ -237,11 +258,13 @@ collections:
       - label: Integrantes
         name: integrantes
         widget: text
-    - label: Contenido actual completo de la página
+    - label: EDITOR HTML · Código completo de esta sección
       name: contenido_completo
-      widget: markdown
+      widget: code
       required: false
-      hint: Texto extraído de la página pública actual. Puedes revisarlo y editarlo desde aquí.
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
   - name: ponentes
     label: 10 · Ponentes y conferencistas
     file: content/10-ponentes-conferencistas.json
@@ -267,11 +290,13 @@ collections:
         name: foto
         widget: image
         required: false
-    - label: Contenido actual completo de la página
+    - label: EDITOR HTML · Código completo de esta sección
       name: contenido_completo
-      widget: markdown
+      widget: code
       required: false
-      hint: Texto extraído de la página pública actual. Puedes revisarlo y editarlo desde aquí.
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
   - name: turismo
     label: 11 · Guía turística
     file: content/11-guia-turistica.json
@@ -290,6 +315,7 @@ collections:
       - label: Descripción
         name: descripcion
         widget: text
+        required: false
       - label: Imagen
         name: imagen
         widget: image
@@ -298,11 +324,13 @@ collections:
         name: enlace
         widget: string
         required: false
-    - label: Contenido actual completo de la página
+    - label: EDITOR HTML · Código completo de esta sección
       name: contenido_completo
-      widget: markdown
+      widget: code
       required: false
-      hint: Texto extraído de la página pública actual. Puedes revisarlo y editarlo desde aquí.
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
   - name: transporte
     label: 12 · Rutas de transporte
     file: content/12-rutas-transporte.json
@@ -328,11 +356,13 @@ collections:
         name: mapa
         widget: string
         required: false
-    - label: Contenido actual completo de la página
+    - label: EDITOR HTML · Código completo de esta sección
       name: contenido_completo
-      widget: markdown
+      widget: code
       required: false
-      hint: Texto extraído de la página pública actual. Puedes revisarlo y editarlo desde aquí.
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
   - name: contacto
     label: 13 · Contacto
     file: content/13-contacto.json
@@ -363,8 +393,10 @@ collections:
         name: url
         widget: string
       required: false
-    - label: Contenido actual completo de la página
+    - label: EDITOR HTML · Código completo de esta sección
       name: contenido_completo
-      widget: markdown
+      widget: code
       required: false
-      hint: Texto extraído de la página pública actual. Puedes revisarlo y editarlo desde aquí.
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
